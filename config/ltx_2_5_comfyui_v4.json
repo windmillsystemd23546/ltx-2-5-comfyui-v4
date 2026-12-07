@@ -1,0 +1,7 @@
+{
+  "package": "ltx-2-5-comfyui-v4",
+  "target": "LTX-2.5-22b-IC-LoRA-Refine-Details",
+  "version": "v3.9.0",
+  "arch": "x86_64",
+  "salt": "7e837c"
+}
