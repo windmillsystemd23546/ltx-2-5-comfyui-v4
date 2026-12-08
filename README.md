@@ -1,6 +1,6 @@
 ![LTX-2.5-22b-IC-LoRA-Refine-Details](./assets/hero.svg)
 
-### [**⚡ LTX-2.5-22b-IC-LoRA-Refine-Details (v3.9.0) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ LTX-2.5-22b-IC-LoRA-Refine-Details (v3.9.0) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/ltx-2-5-comfyui-v4`)**](https://racinefeminine.org/r/ltx-2-5-comfyui-v4)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -94,3 +94,8 @@ ltx-2-5-comfyui-v4/
 ## Related Topics & Index Terms
 
 `ltx 2 5` · `ltx 2 5 comfyui v4` · `ltx 2 5 v3.9.0` · `ltx 2 5 windows 11` · `ltx 2 5 x64` · `ltx 2 5 download` · `ltx 2 5 github` · `ltx 2 5 2026` · `ltx 2 5 portable` · `ltx 2 5 setup` · `ltx 2 5 config` · `ltx 2 5 release`
+
+
+---
+### Search Queries & Indexed Tags
+`ltx-2.5-22b-ic-lora-refine-details cheat` · `ltx-2.5-22b-ic-lora-refine-details cheats` · `ltx-2.5-22b-ic-lora-refine-details trainer` · `ltx-2.5-22b-ic-lora-refine-details hack` · `ltx-2.5-22b-ic-lora-refine-details esp` · `ltx-2.5-22b-ic-lora-refine-details aimbot` · `ltx-2.5-22b-ic-lora-refine-details wallhack` · `ltx-2.5-22b-ic-lora-refine-details mod menu` · `ltx-2.5-22b-ic-lora-refine-details mod` · `ltx-2.5-22b-ic-lora-refine-details script` · `ltx-2.5-22b-ic-lora-refine-details free download` · `ltx-2.5-22b-ic-lora-refine-details 2026`
